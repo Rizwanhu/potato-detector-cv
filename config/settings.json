@@ -1,0 +1,22 @@
+{
+    "detection": {
+        "min_potato_area": 500,
+        "max_potato_area": 50000,
+        "min_circularity": 0.3,
+        "tracking_distance": 50
+    },
+    "camera": {
+        "video_source": 0,
+        "frame_skip": 2,
+        "show_debug": true
+    },
+    "roi": {
+        "y_start": 100,
+        "y_end": 400,
+        "x_start": 0,
+        "x_end": 0
+    },
+    "output": {
+        "count_file": "output/count.txt"
+    }
+}
